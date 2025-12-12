@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+env/
+*.sqlite3
+
+# Node / React
+node_modules/
+build/
+dist/
+.env
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
