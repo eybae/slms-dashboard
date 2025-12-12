@@ -1,0 +1,37 @@
+.app-container {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  background-color: #282c34;
+  color: white;
+  padding: 20px;
+}
+
+.app-nav {
+  margin: 20px 0;
+}
+
+.app-nav button {
+  margin: 0 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.tab-content {
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  padding: 30px;
+  margin: 20px;
+  flex-grow: 1;
+}
+
+.app-footer {
+  background-color: #f1f1f1;
+  padding: 10px;
+  margin-top: auto;
+}
